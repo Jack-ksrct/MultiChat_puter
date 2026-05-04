@@ -21,5 +21,5 @@ A completely free, multi-model AI chat application built with Next.js. No paid s
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/yourusername/ai-multi-chat.git
-cd ai-multi-chat
+git clone https://github.com/yourusername/MultiChat_puter.git
+cd 
